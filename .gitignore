@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# misc
+*.log
+.env
+.DS_Store
